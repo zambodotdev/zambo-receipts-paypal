@@ -14,12 +14,10 @@ Built for the PayPal AI Hackathon (Devpost).
 
 ## How it works
 
-1. The agent opens a job in Zambo (`job_start`) at https://zambo.dev/mcp.
-2. It creates a PayPal Sandbox order (Orders API) and logs the order id as a
-   job step.
-3. It captures the order; the capture id, amount, and item are logged into
-   the same job.
-4. The agent wraps the job (`wrap_up`). Zambo issues an AER-1 receipt at
+1. The agent works through Zambo at https://zambo.dev/mcp. One session id binds its calls into a job.
+2. It creates a PayPal Sandbox order (Orders API) and journals the order id into the job with `journal_log` (Zambo's log for actions performed outside Zambo), which issues its own receipt.
+3. It captures the order; the capture id, amount, and item are journaled into the same job the same way.
+4. The agent wraps the job with the `handover` tool. Zambo issues an AER-1 receipt at
    `https://zambo.dev/run/{receipt_id}` binding the PayPal capture to the
    full job record.
 5. The buyer opens the receipt link and cross-checks the capture id against
