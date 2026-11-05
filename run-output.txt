@@ -1,0 +1,14 @@
+[zambo] caller: paypal-agent-3373679b
+[zambo] job session: paypal-demo-66607d0671a34e84a9a50a6597eaf7c1
+[paypal] SIMULATED order created: SIMULATED-ORDER-4D4A875DBF
+[zambo] journaled order, receipt: https://zambo.dev/run/9ba0d8fa-81ef-4510-a30c-c6832b0f8c07
+[paypal] SIMULATED capture: SIMULATED-CAPTURE-39486D5E3A amount=9.99 USD
+[zambo] journaled capture, receipt: https://zambo.dev/run/fc656bfa-2c7a-45be-ad1a-190d52c69bf8
+[zambo] job wrapped. Receipt: https://zambo.dev/run/e340c33c-ccec-458f-aa9d-fe98f4243969
+{
+  "order_id": "SIMULATED-ORDER-4D4A875DBF",
+  "capture_id": "SIMULATED-CAPTURE-39486D5E3A",
+  "amount": "9.99 USD",
+  "receipt_url": "https://zambo.dev/run/e340c33c-ccec-458f-aa9d-fe98f4243969",
+  "simulated_paypal_leg": true
+}
