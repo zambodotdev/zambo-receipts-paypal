@@ -1,0 +1,8 @@
+[zambo] job wrapped. Receipt: https://zambo.dev/run/84997ce2-cc9d-4d3c-b300-18c8622f6972
+{
+  "order_id": "SIMULATED-ORDER-8D70879442",
+  "capture_id": "SIMULATED-CAPTURE-7C36E80A13",
+  "amount": "9.99 USD",
+  "receipt_url": "https://zambo.dev/run/84997ce2-cc9d-4d3c-b300-18c8622f6972",
+  "simulated_paypal_leg": true
+}

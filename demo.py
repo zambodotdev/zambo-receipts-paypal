@@ -226,4 +226,13 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except requests.HTTPError as e:
+        print(f"HTTP error from {e.request.url if e.request else 'upstream'}: {e}", file=sys.stderr)
+        print("Check the sandbox credentials and that the Sandbox (not Live) "
+              "endpoint is being used.", file=sys.stderr)
+        sys.exit(3)
+    except RuntimeError as e:
+        print(f"Zambo error: {e}", file=sys.stderr)
+        sys.exit(4)
