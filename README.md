@@ -37,8 +37,7 @@ python3 demo.py
 ```
 
 Sandbox only: the demo uses PayPal's sandbox API and a published sandbox
-test card. No real money moves. Zambo's free tier covers the demo's calls;
-picking up and verifying receipts is always free.
+test card. No real money moves. Zambo's 72-hour free trial covers the demo's calls; picking up and verifying receipts is always free.
 
 ## Stack
 
